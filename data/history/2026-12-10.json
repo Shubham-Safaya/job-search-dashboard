@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-10",
+  "total_jobs_today": 170,
+  "jobs_by_source": {
+    "greenhouse": 144,
+    "linkedin": 12,
+    "workday": 9,
+    "ashby": 5
+  },
+  "unique_companies": 44,
+  "avg_domain_score": 32.6,
+  "funnel_by_source": null,
+  "status_counts": null
+}
