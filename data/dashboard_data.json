@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T02:09:08.018577Z",
+  "last_updated": "2026-12-18T00:24:00.920250Z",
   "applications_today": [
     {
       "company": "Datadog",
@@ -27,6 +27,16 @@
         "Please confirm receipt of the above linked Global Data Privacy Notice and US Arbitration Agreement.",
         "To your knowledge, do you or a close relative currently hold a role, have a significant financial interest in, or maintain a close personal ",
         "To your knowledge, were you referred to this position by a senior leader or decision\u2011maker at a current or prospective institutional client,"
+      ]
+    },
+    {
+      "company": "Reddit",
+      "title": "Senior Product Manager, Ads Ranking",
+      "url": "https://boards.greenhouse.io/reddit/jobs/8316020",
+      "status": "manual_required",
+      "note": "Needs your answer: Briefly describe your experience with Ads Ranking products",
+      "questions_needed": [
+        "Briefly describe your experience with Ads Ranking products"
       ]
     }
   ],
@@ -95,13 +105,6 @@
       "reason": "already Security Code \u2014 Manual"
     },
     {
-      "company": "Pinterest",
-      "title": "Staff Product Manager, Retail Media & Audiences",
-      "url": "https://boards.greenhouse.io/pinterest/jobs/8209814",
-      "score": 56,
-      "reason": "already Security Code \u2014 Manual"
-    },
-    {
       "company": "The Trade Desk",
       "title": "Staff Product Manager",
       "url": "https://boards.greenhouse.io/thetradedesk/jobs/5306802007",
@@ -137,11 +140,18 @@
       "reason": "already Security Code \u2014 Manual"
     },
     {
-      "company": "MongoDB",
-      "title": "Staff Product Manager, Atlas Infinite",
-      "url": "https://boards.greenhouse.io/mongodb/jobs/8274029",
-      "score": 41,
-      "reason": "already Security Code \u2014 Manual"
+      "company": "Twilio",
+      "title": "Principal Product Manager",
+      "url": "https://boards.greenhouse.io/twilio/jobs/8447758",
+      "score": 67,
+      "reason": "level excluded"
+    },
+    {
+      "company": "Segment",
+      "title": "Principal Product Manager",
+      "url": "https://boards.greenhouse.io/twilio/jobs/8447758",
+      "score": 67,
+      "reason": "level excluded"
     },
     {
       "company": "Reddit",
@@ -176,7 +186,7 @@
     "https://boards.greenhouse.io/thetradedesk/jobs/5253805007": "open",
     "https://boards.greenhouse.io/roku/jobs/8145007": "open",
     "https://boards.greenhouse.io/roku/jobs/8146077": "open",
-    "https://boards.greenhouse.io/pinterest/jobs/8209814": "open",
+    "https://boards.greenhouse.io/pinterest/jobs/8209814": "closed",
     "https://boards.greenhouse.io/pinterest/jobs/8238389": "open",
     "https://boards.greenhouse.io/mongodb/jobs/7781724": "open",
     "https://boards.greenhouse.io/datadog/jobs/8337954": "open",
@@ -193,16 +203,16 @@
   },
   "days_active": 1,
   "summary": {
-    "total_jobs_today": 163,
+    "total_jobs_today": 161,
     "total_applications": 0,
-    "unique_companies": 43,
-    "avg_domain_score": 31.8,
+    "unique_companies": 41,
+    "avg_domain_score": 32.1,
     "remote_jobs": 4
   },
   "daily_trend": [
     {
-      "date": "2026-12-17",
-      "jobs_found": 163
+      "date": "2026-12-18",
+      "jobs_found": 161
     }
   ],
   "jobs_by_company": [
@@ -212,24 +222,19 @@
       "tier": 2
     },
     {
-      "company": "Databricks",
+      "company": "Cloudflare",
       "count": 12,
       "tier": 5
     },
     {
-      "company": "Cloudflare",
-      "count": 11,
+      "company": "Databricks",
+      "count": 12,
       "tier": 5
     },
     {
       "company": "Verkada",
       "count": 10,
       "tier": 6
-    },
-    {
-      "company": "Pinterest",
-      "count": 8,
-      "tier": 2
     },
     {
       "company": "Anduril",
@@ -239,6 +244,16 @@
     {
       "company": "The Trade Desk",
       "count": 7,
+      "tier": 2
+    },
+    {
+      "company": "Pinterest",
+      "count": 7,
+      "tier": 2
+    },
+    {
+      "company": "Coinbase",
+      "count": 6,
       "tier": 2
     },
     {
@@ -257,19 +272,9 @@
       "tier": 2
     },
     {
-      "company": "Coinbase",
-      "count": 5,
-      "tier": 2
-    },
-    {
       "company": "Lyft",
       "count": 5,
       "tier": 2
-    },
-    {
-      "company": "Affirm",
-      "count": 5,
-      "tier": 6
     },
     {
       "company": "Gusto",
@@ -287,14 +292,19 @@
       "tier": 2
     },
     {
+      "company": "Reddit",
+      "count": 4,
+      "tier": 6
+    },
+    {
+      "company": "Affirm",
+      "count": 4,
+      "tier": 6
+    },
+    {
       "company": "Fivetran",
       "count": 4,
       "tier": 5
-    },
-    {
-      "company": "GitLab",
-      "count": 4,
-      "tier": 6
     },
     {
       "company": "Snap",
@@ -302,14 +312,14 @@
       "tier": 2
     },
     {
-      "company": "Reddit",
-      "count": 3,
-      "tier": 6
-    },
-    {
       "company": "Elastic",
       "count": 3,
       "tier": 5
+    },
+    {
+      "company": "GitLab",
+      "count": 3,
+      "tier": 6
     },
     {
       "company": "Rubrik",
@@ -322,11 +332,6 @@
       "tier": 5
     },
     {
-      "company": "Microsoft",
-      "count": 2,
-      "tier": 1
-    },
-    {
       "company": "Dropbox",
       "count": 2,
       "tier": 2
@@ -335,11 +340,6 @@
       "company": "Instacart",
       "count": 2,
       "tier": 3
-    },
-    {
-      "company": "Samsara",
-      "count": 2,
-      "tier": 6
     },
     {
       "company": "Twilio",
@@ -352,6 +352,16 @@
       "tier": 5
     },
     {
+      "company": "Samsara",
+      "count": 2,
+      "tier": 6
+    },
+    {
+      "company": "Socure",
+      "count": 2,
+      "tier": 6
+    },
+    {
       "company": "Collibra",
       "count": 2,
       "tier": 5
@@ -360,24 +370,24 @@
   "jobs_by_source": {
     "greenhouse": 145,
     "linkedin": 12,
-    "ashby": 4,
-    "workday": 2
+    "ashby": 4
   },
   "domain_score_distribution": {
-    "high": 147,
-    "medium": 16,
+    "high": 143,
+    "medium": 18,
     "low": 0
   },
   "jobs_by_state": {
     "NY": 30,
-    "WA": 12,
-    "CA": 49,
-    "DC": 7,
+    "WA": 8,
+    "CA": 51,
+    "DC": 6,
     "MN": 1,
     "PA": 5,
     "IL": 2,
-    "CO": 1,
+    "HI": 1,
     "VA": 1,
+    "FL": 1,
     "TX": 1
   },
   "top_cities": [
@@ -387,7 +397,7 @@
     },
     {
       "city": "San Francisco, CA",
-      "count": 13
+      "count": 16
     },
     {
       "city": "Palo Alto, CA",
@@ -398,20 +408,16 @@
       "count": 8
     },
     {
-      "city": "Seattle, WA",
-      "count": 7
-    },
-    {
       "city": "New York, PA",
       "count": 5
     },
     {
-      "city": "Remote",
-      "count": 5
+      "city": "Seattle, WA",
+      "count": 4
     },
     {
-      "city": "Mountain View, CA",
-      "count": 3
+      "city": "Remote",
+      "count": 4
     },
     {
       "city": "US-CA-Menlo Park (Remote), CA",
@@ -439,6 +445,10 @@
     },
     {
       "city": "Chicago, CA",
+      "count": 2
+    },
+    {
+      "city": "Mountain View, CA",
       "count": 2
     },
     {
@@ -508,6 +518,28 @@
       "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p>\n<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>\n<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the&nbsp;<a href=\"https://www.pinterestcareers.com/our-life/pinflex/\">flexibility</a> to do your best work. Creating a career you love? It\u2019s Possible.</p>\n<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI.</p>\n<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=\"https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/\">here</a>.</p></div><p>The ideal candidate is a senior-level product leader with deep expertise and 3\u20135 years of experience in the ads measurement ecosystem. The candidate should understand the measurement needs of advertisers, and possess a deep, technical knowledge of internet technologies involved in tagging and data collection. They must have a demonstrated track record of outlining the vision for net-new products and enhancements and driving multi-quarter roadmaps to successful launches. They must bring strong quantitative fluency, understand attribution, browser technologies and privacy regulations. They excel at cross-functional leadership with engineering, data science, design, research, PMM, sales, partnerships, legal, privacy, and policy/integrity, and have proven GTM and adoption muscles to align enablement, customer narratives, and success metrics across stakeholders.</p>\n<p>&nbsp;</p>\n<p><strong>What you\u2019ll do:&nbsp;</strong></p>\n<ul>\n<li><strong>Own</strong> the strategy and end-to-end execution of privacy-centric measurement at Pinterest, including modeled conversions, consent-aware measurement and various privacy enha"
     },
     {
+      "company": "Twilio",
+      "title": "Principal Product Manager",
+      "location": "Remote - US",
+      "source": "greenhouse",
+      "domain_score": 67,
+      "salary_range": "Not listed",
+      "date_found": "2026-12-18",
+      "url": "https://boards.greenhouse.io/twilio/jobs/8447758",
+      "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p>\n<p>At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p>\n<p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you\u2019re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u2019re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p>\n<p><strong>Hiring and how we work</strong></p>\n<p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p>\n<p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p>\n<p>Join the team as Twilio\u2019s next Principal Product Designer (Engagement Experiences UX).</p>\n<p><strong>About the job</strong></p>\n<p>This position is needed to shape the future of AI-powered customer engagement by making intelligent conversations the default across our platform. We are looking for a visionary, highly strategic Principal Product Designer (L5) who will hold a well-grounded point of view on where our product lines and cross-product journeys should go over the next 1\u20132+ years. In this role, you will define the experience architecture for the next evolution of our Conversations product offering\u2014a major multi-product initiative encompassing Twilio Conversations, Profiles, Orchestrator, Memory, and introducing net-new capabilities. As an expert design leader, you will architect the end-to-end UX for how intelligence, preferences, behavioral signals, and contextual d"
+    },
+    {
+      "company": "Segment",
+      "title": "Principal Product Manager",
+      "location": "Remote - US",
+      "source": "greenhouse",
+      "domain_score": 67,
+      "salary_range": "Not listed",
+      "date_found": "2026-12-18",
+      "url": "https://boards.greenhouse.io/twilio/jobs/8447758",
+      "description": "<div class=\"content-intro\"><p><strong>Who we are&nbsp;</strong></p>\n<p>At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to<a class=\"c-link\" href=\"https://customers.twilio.com/\" target=\"_blank\" data-stringify-link=\"https://customers.twilio.com/\" data-sk=\"tooltip_parent\">&nbsp;hundreds of thousands of businesses&nbsp;</a>and empower millions of developers worldwide to craft personalized customer experiences.</p>\n<p>Our dedication to <a class=\"c-link\" href=\"https://www.twilio.com/en-us/blog/open-work\" target=\"_blank\" data-stringify-link=\"https://www.twilio.com/en-us/blog/open-work\" data-sk=\"tooltip_parent\">remote-first work</a>, and strong culture of connection and global inclusion means that no matter your location, you\u2019re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we\u2019re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.<br><span style=\"color: rgb(255, 255, 255);\">.</span></p>\n<p><strong>Hiring and how we work</strong></p>\n<p>We use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!&nbsp;</p>\n<p>Also, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.<br><span style=\"color: rgb(255, 255, 255);\">.</span><strong> </strong></p></div><p><strong>See yourself at Twilio</strong></p>\n<p>Join the team as Twilio\u2019s next Principal Product Designer (Engagement Experiences UX).</p>\n<p><strong>About the job</strong></p>\n<p>This position is needed to shape the future of AI-powered customer engagement by making intelligent conversations the default across our platform. We are looking for a visionary, highly strategic Principal Product Designer (L5) who will hold a well-grounded point of view on where our product lines and cross-product journeys should go over the next 1\u20132+ years. In this role, you will define the experience architecture for the next evolution of our Conversations product offering\u2014a major multi-product initiative encompassing Twilio Conversations, Profiles, Orchestrator, Memory, and introducing net-new capabilities. As an expert design leader, you will architect the end-to-end UX for how intelligence, preferences, behavioral signals, and contextual d"
+    },
+    {
       "company": "The Trade Desk",
       "title": "Principal Product Manager, Marketplace Quality",
       "location": "Los Angeles; New York",
@@ -547,7 +579,7 @@
       "source": "greenhouse",
       "domain_score": 59,
       "salary_range": "Not listed",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/reddit/jobs/8407162",
       "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\">\n<div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa=\"message-text\">\n<div class=\"p-block_kit_renderer\" data-qa=\"block-kit-renderer\">\n<div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\">\n<div class=\"p-rich_text_block\">\n<div class=\"p-rich_text_section\">Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit <a class=\"c-link\" href=\"http://www.redditinc.com/\" target=\"_blank\" data-stringify-link=\"http://redditinc.com\" data-sk=\"tooltip_parent\">www.redditinc.com</a>.</div>\n</div>\n</div>\n</div>\n</div>\n</div></div><p>AI agents are starting to reshape digital marketing, changing how campaigns are planned, bought, and optimized. As more decisions and actions move into agent-driven workflows, the platforms that influence agents\u2019 choices will shape where advertising dollars go. Reddit brings its audience and community intelligence into those decisions and makes it actionable wherever advertisers choose to buy.</p>\n<p>This role offers a ringside seat to that shift. As Staff Product Manager for Agentic Ads AI, you will build zero-to-one experiences that help advertisers plan, create, manage, and optimize campaigns. You will turn emerging AI capabilities into reliable, intuitive products that solve real customer problems.</p>\n<p>You will partner with Engineering, Machine Learning, Design, and Go-to-market to set the product direction and quality bar, then guide new experiences from early development through launch and scale. Customer research, competitive benchmarking, rigorous evaluation, and live product feedback will shape how you iterate.</p>\n<p>Success requires strong execution, clear product judgment, and experience shipping agentic products that work exceptionally well for customers. You don\u2019t need to be an ads expert on day one, but you should be ready to quickly learn the digital marketing industry.<br><br></p>\n<p><strong>The Team</strong></p>\n<p>The Ads Platform &amp; Experiences team builds the tools businesses use to buy med"
     },
@@ -572,17 +604,6 @@
       "date_found": "2026-12-17",
       "url": "https://boards.greenhouse.io/pinterest/jobs/8357828",
       "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p>\n<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>\n<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the&nbsp;<a href=\"https://www.pinterestcareers.com/our-life/pinflex/\">flexibility</a> to do your best work. Creating a career you love? It\u2019s Possible.</p>\n<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI.</p>\n<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=\"https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/\">here</a>.</p></div><p>As Staff Product Manager, Privacy, you\u2019ll define and drive the strategy for privacy across our platform, products, data, security, and AI systems. You\u2019ll own the shared privacy capabilities that enable teams to build trusted, personalized experiences while meeting global regulatory and company commitments.</p>\n<p>This is a highly cross-functional, senior individual-contributor role.</p>\n<h3>What you\u2019ll do</h3>\n<ul>\n<li><strong>Own the privacy platform roadmap</strong>: Lead strategy and execution for foundational capabilities including consent and preference management, data retention and deletion, data subject access requests, policy-based data access, and privacy-enhancing technologies. Treat these as internal products with clear customers, adoption goals, and reliability standards.</li>\n<li><strong>Establish data governance and lineage</strong>: Drive a practical inventory and classification model for PII and sensitive data, including provenance from collection through pipelines, storage, models, tools, and third parties. Ensure consent and opt-out choices reliably propagate downstream.</li>\n<li><strong>Redu"
-    },
-    {
-      "company": "Pinterest",
-      "title": "Staff Product Manager, Retail Media & Audiences",
-      "location": "San Francisco, CA, US; Palo Alto, CA, US; New York, NY, US",
-      "source": "greenhouse",
-      "domain_score": 56,
-      "salary_range": "Not listed",
-      "date_found": "2026-12-17",
-      "url": "https://boards.greenhouse.io/pinterest/jobs/8209814",
-      "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p>\n<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>\n<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the&nbsp;<a href=\"https://www.pinterestcareers.com/our-life/pinflex/\">flexibility</a> to do your best work. Creating a career you love? It\u2019s Possible.</p>\n<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI.</p>\n<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=\"https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/\">here</a>.</p></div><p>Billions of dollars flow through Retail Media Networks (RMNs) onto advertising platforms like Pinterest every year, but it can be a sub-par experience for the RMN, the brand advertiser, and for Pinterest.&nbsp; The RMN\u2019s fees are hidden, campaign setup and management is manual and slow, and Pinterest gets left out of most of the relationship.&nbsp; Pinterest Media Network Connect (PMNC) is Pinterest\u2019s solution to this problem, with complete transparency and self-service capabilities.&nbsp; Pinterest was the first to do this style of solution to the problem, and it is being copied by larger adverting platforms as a result, so we know we\u2019re on the right path.</p>\n<p>&nbsp;</p>\n<p>But changing the retail media network business is not enough.&nbsp; We have ambitions to support a fully transparent, fully self-service audience marketplace, where anyone can transact with anyone else to empower their campaigns with audiences that enhance their performance and reach.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p>You, as the lead for PMNC and audience marketplace, will grow our RMN offerings and build the audience marketplace busines"
     },
     {
       "company": "The Trade Desk",
@@ -624,7 +645,7 @@
       "source": "greenhouse",
       "domain_score": 47,
       "salary_range": "Not listed",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/elastic/jobs/8316745",
       "description": "<div class=\"content-intro\"><p>Elastic, the Search AI Company, enables everyone to find the answers they need in real time, using all their data, at scale \u2014 unleashing the potential of businesses and people. The Elastic Search AI Platform, used by more than 50% of the Fortune 500, brings together the precision of search and the intelligence of AI to enable everyone to accelerate the results that matter. By taking advantage of all structured and unstructured data \u2014 securing and protecting private information more effectively \u2014 Elastic\u2019s complete, cloud-based solutions for search, security, and observability help organizations deliver on the promise of AI.</p></div><div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"8a6km-0-0\"><strong><span data-offset-key=\"8a6km-0-0\"><span data-text=\"true\">What is The Role</span></span></strong></div>\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"8a6km-0-0\">&nbsp;</div>\n<div class=\"p\" data-block=\"true\" data-editor=\"5otm0\" data-offset-key=\"9adrd-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"9adrd-0-0\"><span data-offset-key=\"9adrd-0-0\"><span data-text=\"true\">We're looking for a Principal Product Manager to own how Elastic Security is packaged, priced, and sold on Elastic Cloud Serverless.</span></span></div>\n</div>\n<div class=\"p\" data-block=\"true\" data-editor=\"5otm0\" data-offset-key=\"cbq6v-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"cbq6v-0-0\"><span data-offset-key=\"cbq6v-0-0\"><span data-text=\"true\">More customers want to run SIEM, endpoint, and cloud security on Serverless, and the commercial model decides whether that growth is profitable. You will own the security solution layer on top of the Serverless platform: the tiers, the meters, the margins, and what it is like for a customer to pay for security on a consumption model. The Platform team owns the underlying architecture. You will work with them so that what we sell can be delivered at a healthy margin and quoted with confidence.</span></span></div>\n</div>\n<div class=\"p\" data-block=\"true\" data-editor=\"5otm0\" data-offset-key=\"cmok3-0-0\">\n<div class=\"public-DraftStyleDefault-block public-DraftStyleDefault-ltr\" data-offset-key=\"cmok3-0-0\"><span data-offset-key=\"cmok3-0-0\"><span data-text=\"true\">We are changing how we price and package, and you will help design the new model. You own the pric"
     },
@@ -651,15 +672,26 @@
       "description": "<p>We are seeking a highly skilled Staff IT Product Manager for Internal AI to drive the strategy, delivery, and adoption of AI-powered solutions across our enterprise IT landscape. This role will be pivotal in shaping how AI transforms our internal operations, from service delivery and knowledge management to automation and decision support. The ideal candidate has a proven track record of managing enterprise-scale AI/ML products, collaborating across IT and business functions, and delivering measurable impact.</p>\n<p>We are looking to speak to candidates who are based in San Francisco, CA or Palo Alto, CA for our hybrid working model.</p>\n<h3>Key Responsibilities</h3>\n<ul>\n<li>AI Product Strategy &amp; Roadmap</li>\n<ul>\n<li>Define and execute the internal AI product strategy aligned with enterprise IT and business goals</li>\n<li>Own multiple product lines in the internal AI product space</li>\n<li>Prioritize high-value use cases across IT functions (helpdesk, infrastructure, security, applications, enterprise data)</li>\n<li>Balance quick wins (AI copilots) with longer-term bold initiatives (AI-driven automation and decision-making)</li>\n<li>Experience in implementing AI solutions for enterprises our size and scale.&nbsp; This should include enabling agentic platforms for organizations and bringing to the table the best practices, pitfalls and learnings from such experiences</li>\n</ul>\n<li>Product Management Execution</li>\n<ul>\n<li>Embrace the product mindset and own the lifecycle of AI products\u2014from ideation, critical user journey definition, requirements gathering, vendor evaluation, prototyping, and implementation to scaling in production</li>\n<li>Define and manage product backlogs, roadmaps, and success metrics</li>\n<li>Drive adoption and ensure AI solutions are delivering measurable outcomes (efficiency, cost savings, user experience)</li>\n</ul>\n<li>Stakeholder Engagement</li>\n<ul>\n<li>Partner with IT leaders (Applications, Infrastructure, Security, Service Desk) to identify pain points and AI opportunities</li>\n<li>Collaborate with business stakeholders to ensure alignment and secure sponsorship for AI initiatives</li>\n<li>Communicate product vision, progress, and value realization to executive leadership</li>\n</ul>\n<li>Governance &amp; Risk Management</li>\n<ul>\n<li>Ensure AI adoption complies with enterprise governance, security, privacy, and compliance standards</li>\n<li>Work with data teams to ensure responsible AI practices and guardrails are in "
     },
     {
+      "company": "Reddit",
+      "title": "Senior Product Manager, Ads Ranking",
+      "location": "Remote - United States",
+      "source": "greenhouse",
+      "domain_score": 42,
+      "salary_range": "Not listed",
+      "date_found": "2026-12-18",
+      "url": "https://boards.greenhouse.io/reddit/jobs/8316020",
+      "description": "<div class=\"content-intro\"><div class=\"c-message_kit__blocks c-message_kit__blocks--rich_text\">\n<div class=\"c-message__message_blocks c-message__message_blocks--rich_text\" data-qa=\"message-text\">\n<div class=\"p-block_kit_renderer\" data-qa=\"block-kit-renderer\">\n<div class=\"p-block_kit_renderer__block_wrapper p-block_kit_renderer__block_wrapper--first\">\n<div class=\"p-rich_text_block\">\n<div class=\"p-rich_text_section\">Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet\u2019s largest sources of information. For more information, visit <a class=\"c-link\" href=\"http://www.redditinc.com/\" target=\"_blank\" data-stringify-link=\"http://redditinc.com\" data-sk=\"tooltip_parent\">www.redditinc.com</a>.</div>\n</div>\n</div>\n</div>\n</div>\n</div></div><h4><strong>About the Role</strong></h4>\n<p>Reddit is the \"front page of the internet,\" home to thousands of communities, endless conversation, and authentic human connection. As our platform scales, our Ads monetization engine must scale with it\u2014delivering highly relevant ads to users while maximizing ROI for our advertisers.</p>\n<p>The mission of this role is to improve lower-funnel prediction models used by Reddit\u2019s ads ranking and delivery systems. These models estimate post-click outcomes\u2014including purchases, leads, and app installs\u2014to improve advertiser performance and ad relevance. You will own product strategy, roadmap, success metrics, and results; guide trade-offs across model quality, latency, cost, and delivery; and partner with ML Engineering and Data Science, who lead architecture and implementation.</p>\n<h4><strong>What You\u2019ll Do</strong></h4>\n<ul>\n<li><strong>Drive Product Strategy: </strong>Set the strategy and roadmap for Reddit\u2019s lower-funnel prediction models, prioritizing investments that improve post-click outcomes and advertiser ROAS<strong>.</strong></li>\n<li><strong>Advance Model Performance: </strong>Partner with Data Science and ML Engineering to improve model accuracy, calibration, coverage, and robustness. Connect offline model quality to campaign and business outcomes, using experimentation to guide launch, iteration, and rollback decisions.</li>\n<li><strong>Lead End-to-End Decisions: </str"
+    },
+    {
       "company": "Duolingo",
       "title": "Staff Product Manager, Growth ML",
       "location": "New York, NY; Pittsburgh, PA",
       "source": "greenhouse",
       "domain_score": 42,
       "salary_range": "$94K-$2K",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/duolingo/jobs/8962987002",
-      "description": "<p data-renderer-start-pos=\"1475\" data-local-id=\"f28bff94-2a2c-475c-b041-8f92a3552953\">Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in!</p>\n<p data-renderer-start-pos=\"1703\" data-local-id=\"e7057569-8b3c-4957-88c9-96b72c1faa7a\">Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to <a class=\"_ymio1r31 _ypr0glyw _zcxs1o36 _mizu1v1w _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu1r31 _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _syaz13af _1a3b1r31 _4fpr8stv _5goinqa1 _f8pj13af _9oik1r31 _1bnxglyw _jf4cnqa1 _30l313af _1nrm1r31 _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1\" href=\"https://blog.duolingo.com/tag/product/?utm_source=greenhouse.com&amp;utm_medium=referral&amp;utm_campaign=pmblog_gh_091224\" data-renderer-mark=\"true\"><u data-renderer-mark=\"true\">major product decisions</u></a>. Backed by strong analytical skills and business acumen, and inspired by access to senior leadership and transparency into how they make product decisions, our PMs develop insights that lead to new product ideas and Duolingo\u2019s next beloved feature.&nbsp;</p>\n<p data-renderer-start-pos=\"2099\" data-local-id=\"e3e4853c-d7fc-4da7-aa46-74df26bf5759\">Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world.</p>\n<hr>\n<p style=\"text-align: left;\"><strong>About the role...</strong></p>\n<p>As our founding ML Product Manager in Growth, you\u2019ll shape the future of Duolingo\u2019s most iconic surfaces and mechanics for millions of users. You\u2019ll define and own the ML strategy across out-of-app and in-app experiences, including our iconic notifications and widgets, and our core mechanics like leaderboards and streaks. You\u2019ll also become the hub of ML expertise for the whole Growth org, helping every team move faster and think bigger with ML.</p>\n<p>This is a highly cross-functional role spanning product, engineering, data science and ML/AI. You\u2019ll work closely with partners across disciplines to develop new ideas, run fast experiments, and turn what we learn into product strategy that helps more learners build lasting habits.&nbsp;</p>\n<p>We\u2019re looking for builders with ML expertise who love getting into the weeds and moving quickly through hypothesis \u2192 validation \u2192 "
+      "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available.<br><br>We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be.<br><br>You\u2019ll work with curious, talented people who challenge and support one another, take real ownership and care deeply about the impact of their work. Together, we\u2019re helping millions of people around the world build a lasting learning habit - and having fun along the way.</p></div><p data-renderer-start-pos=\"1475\" data-local-id=\"f28bff94-2a2c-475c-b041-8f92a3552953\">Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in!</p>\n<p data-renderer-start-pos=\"1703\" data-local-id=\"e7057569-8b3c-4957-88c9-96b72c1faa7a\">Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to <a class=\"_ymio1r31 _ypr0glyw _zcxs1o36 _mizu1v1w _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu1r31 _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _syaz13af _1a3b1r31 _4fpr8stv _5goinqa1 _f8pj13af _9oik1r31 _1bnxglyw _jf4cnqa1 _30l313af _1nrm1r31 _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1\" href=\"https://blog.duolingo.com/tag/product/?utm_source=greenhouse.com&amp;utm_medium=referral&amp;utm_campaign=pmblog_gh_091224\" data-renderer-mark=\"true\"><u data-renderer-mark=\"true\">major product decisions</u></a>. Backed by strong analytical skills and business acumen, and inspired by access to senior leadership and transparency into how they make product decisions, our PMs develop insights that lead to new product ideas and Duolingo\u2019s next beloved feature.&nbsp;</p>\n<p data-renderer-start-pos=\"2099\" data-local-id=\"e3e4853c-d7fc-4da7-aa46-74df26bf5759\">Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world.</p>\n<hr>\n<p style=\"text-align: left;\"><strong>About the role...</strong></p>\n<p>As our founding ML Product Manager in Growth, you\u2019ll shape the future of Duolingo\u2019s most iconic surfaces and mechanics for millions of users"
     },
     {
       "company": "Pinterest",
@@ -684,24 +716,13 @@
       "description": "<div class=\"content-intro\"><p><strong>About Pinterest:</strong></p>\n<p>Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.</p>\n<p>Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the&nbsp;<a href=\"https://www.pinterestcareers.com/our-life/pinflex/\">flexibility</a> to do your best work. Creating a career you love? It\u2019s Possible.</p>\n<p>At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI.</p>\n<p>Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process <a href=\"https://www.pinterestcareers.com/our-philosophy-on-ai-in-hiring/\">here</a>.</p></div><p>The Ads Quality team helps Pinners move from inspiration to action by showing the right ad at the right time.&nbsp; We are at the core of the entire ads system optimizing for Pinner, Advertiser, and Pinterest value.&nbsp; The output of this work will both be highly impactful (driving measurable value for Pinners and Advertisers) and highly visible (your launches will change the way the app looks and feels), and will critically contribute to our mission of helping hundreds of millions of people find the inspiration to create a life they love.&nbsp;</p>\n<p>The ideal candidate has a passion for delighting our Pinners and strong intuition about what matters most to their experience.&nbsp; In addition, they must possess a deep understanding of the back-end systems, have worked cross functionally with engineering, data teams, and PMM and understand&nbsp; the interaction effects of introducing qualitatively different content onto the page, and tradeoff dynamics of the ads marketplace.&nbsp;&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>What you\u2019ll do:&nbsp;</strong></p>\n<ul>\n<li><strong>Own</strong> a vision for new and existing"
     },
     {
-      "company": "MongoDB",
-      "title": "Staff Product Manager, Atlas Infinite",
-      "location": "United States",
-      "source": "greenhouse",
-      "domain_score": 41,
-      "salary_range": "Not listed",
-      "date_found": "2026-12-17",
-      "url": "https://boards.greenhouse.io/mongodb/jobs/8274029",
-      "description": "<p>The Staff Product Manager is an Individual Contributor (IC) product leader responsible for a broad platform surface for Atlas Infinite at MongoDB. Atlas Infinite is the largest architectural innovation in MongoDB Atlas ever, purpose-built to handle today's speed and scale of development and demand.&nbsp;</p>\n<p>In this position, you will own and solve end-to-end problems around the user experience and database experience of Atlas Infinite, including but limited to feature discovery, activation, monetization, and retention. You will see patterns, opportunities, and risks across areas, own cross-team product and architectural trade-offs, establish reusable standards for PM craft, and align senior stakeholders around multi-year bets. You have deep knowledge of cloud database platforms, distributed data systems, and enterprise product development.</p>\n<p>You will partner closely with cross-functional engineering leaders, product peers, and executive stakeholders to drive outcomes across organizational boundaries, guiding a portfolio spanning Atlas Infinite's disaggregated compute and storage architecture, production workload readiness, migration and Atlas interoperability, and the new customer experiences this architecture may make possible. You will not inherit a closed list of future features: part of your mandate is to discover opportunities we have not yet articulated and challenge assumptions about which problems matter most. With AWS public preview now live, you will help turn real workload evidence into a credible path to GA and subsequent releases, in close partnership with the existing team.</p>\n<p>This role can be based out of a MongoDB office or remotely in the United States.</p>\n<h3>Responsibilities</h3>\n<ul>\n<li>Interlinked Vision &amp; Multi-Year Bets: Set and champion a product vision across Atlas Infinite's capabilities, while actively discovering opportunities that are not on today's roadmap or fit any single team's remit. Explore what decoupled compute and storage could make possible for developers, enterprises, and emerging AI workloads; use hypotheses, customer evidence, prototypes, and market signals to uncover needs we have not yet named. Branching, on-demand compute, and instant recovery are examples of possible bets. Make the case for investment and prioritization, including build-vs-buy considerations, and distinguish exploratory vision from release commitments</li>\n<li>Cross-Team Execution: Along with program management, own execut"
-    },
-    {
       "company": "Cloudflare",
       "title": "Senior Product Manager, Wallets",
       "location": "In-Office",
       "source": "greenhouse",
       "domain_score": 41,
       "salary_range": "Not listed",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8164269",
       "description": "<div class=\"content-intro\"><h3>About Us</h3>\n<p>At Cloudflare, we are on a mission to help build a better Internet. Today the company runs one of the world\u2019s largest networks that powers millions of websites and other Internet properties for customers ranging from individual bloggers to SMBs to Fortune 500 companies. Cloudflare protects and accelerates any Internet application online without adding hardware, installing software, or changing a line of code. Internet properties powered by Cloudflare all have web traffic routed through its intelligent global network, which gets smarter with every request. As a result, they see significant improvement in performance and a decrease in spam and other attacks. Cloudflare was named to Entrepreneur Magazine\u2019s Top Company Cultures list and ranked among the World\u2019s Most Innovative Companies by Fast Company.</p>\n<p>At Cloudflare, we\u2019re not looking for people who wait for a polished roadmap; we\u2019re looking for the builders who see the cracks in the Internet that everyone else has simply learned to live with. We value candidates who have the instinct to spot a \"normalized\" problem and the AI-native curiosity to create a solution using the latest tools. Our culture is built on iteration, leveraging AI to ship faster today to make it better tomorrow, while ensuring that every improvement, no matter how small, is shared across the team to lift everyone up. If you\u2019re the type of person who values curiosity over bureaucracy, and that AI is a partner in solving tough problems to keep the Internet moving forward, you\u2019ll fit right in.</p></div><p><strong>Available Locations: Austin or San Francisco (Hybrid)</strong></p>\n<p><strong>About the team</strong></p>\n<p>For 30 years, the web has run on a simple economic bargain: trading content for human attention. That attention has been monetized through advertising, subscriptions, and e-commerce. This bargain funded the Internet as we know it.&nbsp;</p>\n<p>But as agents become the dominant Internet users, the model is breaking. An agent does not look at ads or need to maintain a monthly subscription to all the tools it wants to access. It reads a page or consumes a data feed once, takes what it needs, and moves on. Across the web, AI crawlers already request content anywhere from a hundred to tens of thousands of times for every visitor they <a href=\"https://blog.cloudflare.com/ai-crawler-traffic-by-purpose-and-industry/\">send back</a>. We need new business models, fit for this new er"
     },
@@ -723,7 +744,7 @@
       "source": "greenhouse",
       "domain_score": 39,
       "salary_range": "Not listed",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/affirm/jobs/8011038003",
       "description": "<div class=\"content-intro\"><p>At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.</p></div><h3 data-pm-slice=\"1 1 []\"><strong>About the Product team</strong></h3>\n<p>The Product team listens to our customers\u2019 needs and translates those insights into a clear product vision. The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. We rely on empathy, curiosity, and business sense to prioritize features and improve experiences. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision.</p>\n<h3><strong>About the role</strong></h3>\n<p>Millions of people use the Affirm Card, but we don\u2019t yet give them a reason to keep coming back beyond the product itself. You\u2019ll build our consumer loyalty program from scratch: what people earn, how they move up, and why Affirm becomes their default way to pay.</p>\n<h3><strong>What you\u2019ll do</strong></h3>\n<ul>\n<li>\n<p>Own the vision and roadmap for Affirm\u2019s consumer loyalty program, setting the hypotheses, success metrics, and sequencing across multiple quarters</p>\n</li>\n<li>\n<p>Launch the first version of rewards and tiers, including earn mechanics, member benefits, redemption, and the surfaces that make the value obvious in app, at checkout, and after a purchase</p>\n</li>\n<li>\n<p>Build the engagement loops (progress, milestones, personalized offers) that turn a one-time borrower into someone who reaches for Affirm every week</p>\n</li>\n<li>\n<p>Own the program economics: reward liability, funding mix across merchant-funded offers, interchange and network incentives, and the case for incremental GMV against cost per member</p>\n</li>\n<li>\n<p>Set up the measurement foundation for loyalty, including holdouts, incrementality testing and long-run LTV, then tune earn and burn rates and tier thresholds off what the data says</p>\n</li>\n<li>\n<p>Partner with Risk, Credit, Legal, Compliance, Finance and Marketing to design rewards that are compliant and clearly disclosed, with no hidden fees or fine print that surprises people</p>\n</li>\n<li>\n<p>Align senior stakeholders and pull together dependencies across Card, Shopping, Servicing and Marketing, leading embedded engineering and design pods through a lot of ambiguity</p>\n</li>\n</ul>\n<h3><strong>What we look for</"
     },
@@ -734,9 +755,9 @@
       "source": "greenhouse",
       "domain_score": 39,
       "salary_range": "$94K-$2K",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/duolingo/jobs/8981476002",
-      "description": "<p data-renderer-start-pos=\"1475\" data-local-id=\"f28bff94-2a2c-475c-b041-8f92a3552953\">Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in!</p>\n<p data-renderer-start-pos=\"1703\" data-local-id=\"e7057569-8b3c-4957-88c9-96b72c1faa7a\">Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to <a class=\"_ymio1r31 _ypr0glyw _zcxs1o36 _mizu1v1w _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu1r31 _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _syaz13af _1a3b1r31 _4fpr8stv _5goinqa1 _f8pj13af _9oik1r31 _1bnxglyw _jf4cnqa1 _30l313af _1nrm1r31 _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1\" href=\"https://blog.duolingo.com/tag/product/?utm_source=greenhouse.com&amp;utm_medium=referral&amp;utm_campaign=pmblog_gh_091224\" data-renderer-mark=\"true\"><u data-renderer-mark=\"true\">major product decisions</u></a>. Backed by strong analytical skills and business acumen, and inspired by access to senior leadership and transparency into how they make product decisions, our PMs develop insights that lead to new product ideas and Duolingo\u2019s next beloved feature.&nbsp;</p>\n<p data-renderer-start-pos=\"2099\" data-local-id=\"e3e4853c-d7fc-4da7-aa46-74df26bf5759\">Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world.</p>\n<hr>\n<p style=\"text-align: left;\"><strong>About the role...</strong></p>\n<p>Kids are one of Duolingo\u2019s fastest-growing groups of learners, but our product wasn\u2019t built with them in mind. As the Senior Staff Product Manager for Kids, you\u2019ll own the business and the product experience for kids and families on Duolingo, from simpler sign-up and account flows to family accounts, parental controls, and account linking that parents trust. You\u2019ll build AI-first, using generative AI to create safe, age-appropriate, and delightful learning experiences, with ample room to grow DAU and revenue. Kids touch every part of the app, so you\u2019ll align teams across the company and partner directly with our C-suite to shape company priorities.</p>\n<p><strong>\ud83e\udde0&nbsp; You will...</strong></p>\n<ul>\n<li>Act as GM for the kids business, owning strategy, goals, and results across product, growth, and revenue</li>\n<li>Set and own the vision and multi-year strategy for the "
+      "description": "<div class=\"content-intro\"><p>Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available.<br><br>We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what education can be.<br><br>You\u2019ll work with curious, talented people who challenge and support one another, take real ownership and care deeply about the impact of their work. Together, we\u2019re helping millions of people around the world build a lasting learning habit - and having fun along the way.</p></div><p data-renderer-start-pos=\"1475\" data-local-id=\"f28bff94-2a2c-475c-b041-8f92a3552953\">Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in!</p>\n<p data-renderer-start-pos=\"1703\" data-local-id=\"e7057569-8b3c-4957-88c9-96b72c1faa7a\">Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to <a class=\"_ymio1r31 _ypr0glyw _zcxs1o36 _mizu1v1w _1ah3dkaa _ra3xnqa1 _128mdkaa _1cvmnqa1 _4davt94y _4bfu1r31 _1hms8stv _ajmmnqa1 _vchhusvi _kqswh2mm _ect4ttxp _syaz13af _1a3b1r31 _4fpr8stv _5goinqa1 _f8pj13af _9oik1r31 _1bnxglyw _jf4cnqa1 _30l313af _1nrm1r31 _c2waglyw _1iohnqa1 _9h8h12zz _10531ra0 _1ien1ra0 _n0fx1ra0 _1vhv17z1\" href=\"https://blog.duolingo.com/tag/product/?utm_source=greenhouse.com&amp;utm_medium=referral&amp;utm_campaign=pmblog_gh_091224\" data-renderer-mark=\"true\"><u data-renderer-mark=\"true\">major product decisions</u></a>. Backed by strong analytical skills and business acumen, and inspired by access to senior leadership and transparency into how they make product decisions, our PMs develop insights that lead to new product ideas and Duolingo\u2019s next beloved feature.&nbsp;</p>\n<p data-renderer-start-pos=\"2099\" data-local-id=\"e3e4853c-d7fc-4da7-aa46-74df26bf5759\">Join our life-changing mission to develop education for our half a billion (and growing!) learners around the world.</p>\n<hr>\n<p style=\"text-align: left;\"><strong>About the role...</strong></p>\n<p>Kids are one of Duolingo\u2019s fastest-growing groups of learners, but our product wasn\u2019t built with them in mind. As the Senior Staff Product M"
     },
     {
       "company": "Pinterest",
@@ -778,20 +799,9 @@
       "source": "greenhouse",
       "domain_score": 37,
       "salary_range": "Not listed",
-      "date_found": "2026-12-17",
+      "date_found": "2026-12-18",
       "url": "https://boards.greenhouse.io/databricks/jobs/8679974002",
       "description": "<p data-pm-slice=\"1 1 []\">GAQ126R40</p>\n<p>We're looking for a Product Manager to lead the strategy, implementation, and evolution of our SAP platform. In this role, you'll define the product vision for SAP as the foundation of Finance operations while building the intelligent automation layer that transforms manual, transaction-heavy processes into streamlined, AI-powered workflows. Working closely with Finance and Engineering, you'll shape the future of finance operations by combining the strength of SAP with agentic AI to deliver a simpler, more automated, and more intelligent experience for Finance users.</p>\n<h4><strong>The Opportunity</strong></h4>\n<p>SAP will serve as the foundation for Databricks' core finance processes, including Record-to-Report, Source-to-Pay, and Order-to-Cash. As the SAP Product Manager, you will shape how Finance users interact with these processes by building an intelligent, AI-powered agentic layer on top of SAP. Rather than navigating multiple systems and performing manual tasks, Finance teams will rely on AI-driven workflows that automate routine work, surface the right insights, and guide users through exceptions and approvals. Your mission is to combine the strength of SAP with the power of the Databricks AI to create a modern, highly automated finance experience that enables the business to scale.</p>\n<p data-renderer-start-pos=\"2006\"><strong data-renderer-mark=\"true\">The impact you will have:&nbsp;</strong></p>\n<ul class=\"ak-ul\" data-indent-level=\"1\">\n<li>\n<p data-renderer-start-pos=\"2289\"><strong>Own the SAP &amp; Intelligent Automation Strategy:</strong> Lead the product strategy and roadmap for Databricks' SAP platform, ensuring it serves as the foundation for scalable, best-in-class finance operations. Drive SAP implementations, platform evolution, and business process transformation while defining the automation roadmap that leverages AI and agentic workflows to simplify user experiences, reduce manual effort, and improve operational efficiency.</p>\n</li>\n<li>\n<p data-renderer-start-pos=\"2302\"><strong>Lead the AI &amp; Agentic Layer:</strong> Design, build, and deploy intelligent agentic workflows on top of SAP, partnering with engineering and data teams on the orchestration, retrieval, and guardrail patterns that make agents safe to act on financial and procurement data.</p>\n</li>\n<li>\n<p data-renderer-start-pos=\"2315\"><strong>Unify SAP Data in the Lakehouse:</strong> Own the product requirements for getting SAP"
-    },
-    {
-      "company": "Databricks",
-      "title": "Staff Product Manager, Security",
-      "location": "Seattle, Washington",
-      "source": "greenhouse",
-      "domain_score": 37,
-      "salary_range": "Not listed",
-      "date_found": "2026-12-17",
-      "url": "https://boards.greenhouse.io/databricks/jobs/7110509002",
-      "description": "<p>P-1016</p>\n<p>At Databricks, we are passionate about helping data teams solve the world's toughest problems \u2014 from making the next mode of transportation a reality to accelerating the development of medical breakthroughs. We do this by building and running the world's best data and AI infrastructure platform so our customers can use deep data insights to improve their business. To achieve our mission, we strive to radically simplify the experience of our users as they undertake complex data management projects, while ensuring that we protect their data with the highest standards of security.</p>\n<p>In this role, you will lead all aspects of data security for the Databricks Lakehouse platform. You will drive the product strategy to identify, prioritize and deliver both the external and internal controls necessary for customers to meet their privacy, confidentiality, digital sovereignty and other regulatory obligations. You will create elegant yet simple policy models that enable customers to control access to their most important assets. Your work will help IT and security administrators feel at ease with increasing Databricks usage in their organization. Our data champions will benefit from the data security and operational simplicity you provide, to ensure that they can focus their time on creating most value for their users. You will report to a Senior Director of Product management.</p>\n<p><strong>The impact you will have:</strong></p>\n<ul>\n<li>Make security a market differentiator that enables Databricks to succeed in enterprise and regulated industries.</li>\n<li>Help Databricks gain the trust of CSO teams of security sensitive customers and qualify the Lakehouse platform for all data classes in the customer organization.</li>\n<li>Build a vision for a best-in-class network and data security policy model that provides secure access to customer workloads and data while minimizing exposure to unauthorized access and risk of data loss.</li>\n<li>Partner with privacy, legal, and security teams to deliver anonymization, retention, and residency for regulated data and sensitive assets such as AI models.</li>\n<li>Deepen our understanding of evolving threats and corresponding technologies in data security. Use customer inputs to serve as an expert and propose new innovations or best practices from the industry.</li>\n<li>Partner with cloud providers and support confidential compute</li>\n<li>Rationalize and refine the differences in customer experience and data"
     }
   ]
 }
